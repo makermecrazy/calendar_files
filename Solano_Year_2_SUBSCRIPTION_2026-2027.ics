@@ -2184,27 +2184,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:solano-y2-retreat-20270312@makermecrazy
-DTSTAMP:20260914T230000Z
-LAST-MODIFIED:20260914T230000Z
-SEQUENCE:3
+DTSTAMP:20261216T043547Z
+LAST-MODIFIED:20261216T043547Z
+SEQUENCE:4
 DTSTART;TZID=America/Los_Angeles:20270312T173000
 DTEND;TZID=America/Los_Angeles:20270314T113000
 SUMMARY:Solano Confirmation Year 2 - Year 2 Retreat
-LOCATION:Santiago Retreat Center\, 27912 Baker Canyon Rd\, Silverado\, CA
-  92676
-DESCRIPTION:Year 2 Retreat. Friday March 12 at 5:30 PM through Sunday Mar
- ch 14 at 11:30 AM. Santiago Retreat Center\, 27912 Baker Canyon Rd\, Sil
- verado\, CA 92676. 714-649-9800. info@santiagoretreatcenter.org. https:/
- /www.santiagoretreatcenter.org/\n\nDOCUMENTS\nComplete Year 2 Packet:\nh
- ttps://raw.githubusercontent.com/makermecrazy/calendar_files/main/Solano
- _Youth_Confirmation_Year_2_Packet_2026-2027.pdf\n\nYear 2 Calendar:\nhtt
- ps://raw.githubusercontent.com/makermecrazy/calendar_files/main/Solano_Y
- ear_2_Calendar_2026-2027.pdf\n\nSOLANO LINKS\nSolano Youth:\nhttps://www
- .solanocatholic.org/solanoyouth\n\nConfirmation:\nhttps://www.solanocath
- olic.org/confirmation\n\nSummit Meal and Service Signup:\nhttps://m.sign
- upgenius.com/#!/showSignUp/10C0A45A9A92BA2F85-63825727-meals?useFullSite
- =false\n\nCONTACT\nMatt Franklin - Youth Ministry Coordinator\n949-589-1
- 709 x2138\nmfranklin@solanocatholic.org\nsolanoyouth@solanocatholic.org
+LOCATION:Lazy W Ranch\, 23852 Hot Spring Canyon Rd\, San Juan Capistrano\, 
+ CA 92675
+DESCRIPTION:Year 2 Retreat. Friday March 12 at 5:30 PM through Sunday March
+  14 at 11:30 AM. Lazy W Ranch\, 23852 Hot Spring Canyon Rd\, San Juan Capi
+ strano\, CA 92675. Drop-off and pickup at Lazy W Ranch. Registration due F
+ ebruary 22\, 2027. Fee: $250. Waiver upload required. Registration form: h
+ ttps://form.jotform.com/262514761259158\n\nDOCUMENTS\nComplete Year 2 Pack
+ et:\nhttps://raw.githubusercontent.com/makermecrazy/calendar_files/main/So
+ lano_Youth_Confirmation_Year_2_Packet_2026-2027.pdf\n\nYear 2 Calendar:\nh
+ ttps://raw.githubusercontent.com/makermecrazy/calendar_files/main/Solano_Y
+ ear_2_Calendar_2026-2027.pdf\n\nSOLANO LINKS\nSolano Youth:\nhttps://www.s
+ olanocatholic.org/solanoyouth\n\nConfirmation:\nhttps://www.solanocatholic
+ .org/confirmation\n\nSummit Meal and Service Signup:\nhttps://m.signupgeni
+ us.com/#!/showSignUp/10C0A45A9A92BA2F85-63825727-meals?useFullSite=false\n
+ \nCONTACT\nMatt Franklin - Youth Ministry Coordinator\n949-589-1709 x2138\
+ nmfranklin@solanocatholic.org\nsolanoyouth@solanocatholic.org
 URL:https://www.solanocatholic.org/confirmation
 ATTACH;VALUE=URI;FMTTYPE=application/pdf:https://raw.githubusercontent.co
  m/makermecrazy/calendar_files/main/Solano_Youth_Confirmation_Year_2_Pack
